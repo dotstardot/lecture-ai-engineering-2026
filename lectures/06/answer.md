@@ -10,7 +10,6 @@
 - STEP 4 の [tool call]：aws_aws___search_documentation({'topics': ['general'], 'search_phrase': 'Amazon S3 バージョニング 概要'})
 - 気づき・疑問： 複数のツール、MCPがmcp_servers.jsonにあった場合にエージェントがどれを選んでいるのかが知りたい。
 
-
 ## 宿題
 
 <!-- 基礎・実装・発展のどれか1つに取り組めば完了です。 -->
